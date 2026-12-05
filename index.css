@@ -10,6 +10,16 @@ header{
     padding: 45px 0;
 }
 
+/* 
+Challenge:
+1. Add CSS so the text in the first section 
+   renders correctly. 
+⚠️ Watch out for the amount of white space 
+   you have between the start of the section 
+   and the h2.
+⚠️ Don't write too much code!
+*/
+
 h1{
     color: whitesmoke;
     font-size: 36px;
@@ -21,20 +31,22 @@ h3{
     font-size: 20px;
     margin:0;
 }
-.w-100{
-    width:100%;
-}
-
-/* 
-Challenge:
-1. Create a "section" selector and give it the 
-   same padding as the header.
-2. In index.html, find the image of the purple 
-   sneakers and attach a class to it. 
-3. Make it so this image takes up 100% 
-   of the section width.
-*/
 
 section{
-    padding: 45px 0 
+    padding: 45px 0;
+    color: #2b283a;
+    
+}
+
+section h2{
+    font-size: 24px;
+    margin: 0;
+}
+
+section p{
+    font-size: 16px;
+}
+
+.main-image{
+    width:100%;
 }
